@@ -1,6 +1,4 @@
-# About Me:
-Passionate about software development, problem-solving, and building real-world applications.<br>- Backend Development<br>- Data Analytics<br>- Data Science<br>- DSA & Problem Solving
-
+DSA & Problem Solving
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/karrolla-vishnuteja) 
