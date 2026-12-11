@@ -1,5 +1,5 @@
-# 💫 About Me:
-Passionate about software development, problem-solving, Data Science and building real-world applications.<br>- Backend Development<br>- Data Analytics
+# About Me:
+Passionate about software development, problem-solving, and building real-world applications.<br>- Backend Development<br>- Data Analytics<br>- Data Science<br>- DSA & Problem Solving
 
 
 ## 🌐 Socials:
